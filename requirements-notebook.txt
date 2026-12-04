@@ -1,6 +1,8 @@
 # Benodigd voor vogelgeluiden_baseline_v1.ipynb.
 # De exacte versies van een uitgevoerde run staan in resultaten/vogelgeluiden_baseline_v1/instellingen.json.
 numpy>=1.26
+librosa>=0.10
+soundfile>=0.12
 pandas>=2.0
 matplotlib>=3.8
 scikit-learn>=1.3

@@ -1,26 +1,151 @@
-dataset_index,xc_id,werkelijk,type_geluid,bestandspad,spec_pad,voorspeld,correct,modelscore,score_merel,score_roodborst,score_koolmees,score_vink,score_huismus
-2,1191990,Merel,nocturnal flight call,vogel_dataset_v1/clips_wav/Turdus_merula/XC1191990.wav,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1191990.npy,Merel,True,0.36397877,0.36397877,0.11620011,0.108296685,0.124659814,0.28686464
-4,1192836,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1192836.wav,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1192836.npy,Vink,False,0.32077816,0.16071607,0.13626422,0.26268265,0.32077816,0.119558945
-12,1194406,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194406.wav,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194406.npy,Vink,False,0.2993641,0.1928093,0.11209579,0.2704783,0.2993641,0.12525254
-13,1194420,Merel,alarm call,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194420.wav,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194420.npy,Huismus,False,0.4814986,0.17952155,0.10463263,0.1318947,0.102452524,0.4814986
-15,1194451,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194451.wav,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194451.npy,Vink,False,0.28074697,0.21048576,0.22611776,0.23694216,0.28074697,0.045707304
-26,1189985,Roodborst,"call, flight call, nocturnal flight call",vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1189985.wav,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1189985.npy,Huismus,False,0.44669515,0.1853214,0.1417489,0.11085087,0.11538369,0.44669515
-31,1191076,Roodborst,"call, song",vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191076.wav,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191076.npy,Roodborst,True,0.3133005,0.11942736,0.3133005,0.2557621,0.20130682,0.11020321
-33,1191078,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191078.wav,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191078.npy,Roodborst,True,0.4080974,0.121455684,0.4080974,0.24430263,0.15039729,0.07574703
-38,1191084,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191084.wav,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191084.npy,Roodborst,True,0.41457805,0.11296231,0.41457805,0.25138792,0.16827138,0.05280028
-41,1192854,Roodborst,alarm call,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1192854.wav,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1192854.npy,Huismus,False,0.37369305,0.15002045,0.15616064,0.1237598,0.19636601,0.37369305
-53,1152246,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC1152246.wav,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1152246.npy,Vink,False,0.4448705,0.155575,0.0916246,0.19216982,0.4448705,0.11576005
-58,1167062,Koolmees,"begging call, call",vogel_dataset_v1/clips_wav/Parus_major/XC1167062.wav,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167062.npy,Merel,False,0.29770327,0.29770327,0.16033845,0.19228122,0.25273386,0.09694323
-59,1167063,Koolmees,"begging call, call",vogel_dataset_v1/clips_wav/Parus_major/XC1167063.wav,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167063.npy,Merel,False,0.29770327,0.29770327,0.16033845,0.19228122,0.25273386,0.09694323
-66,1181778,Koolmees,call,vogel_dataset_v1/clips_wav/Parus_major/XC1181778.wav,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1181778.npy,Huismus,False,0.2345892,0.18642065,0.19804162,0.19711451,0.18383402,0.2345892
-72,1193403,Koolmees,"call, flight call",vogel_dataset_v1/clips_wav/Parus_major/XC1193403.wav,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1193403.npy,Huismus,False,0.3106029,0.30296502,0.09885371,0.13162005,0.1559583,0.3106029
-78,1152618,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152618.wav,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1152618.npy,Vink,True,0.47816023,0.13611029,0.07614038,0.17186528,0.47816023,0.13772371
-81,1156198,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1156198.wav,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1156198.npy,Merel,False,0.31350407,0.31350407,0.12754144,0.19138986,0.2213961,0.14616852
-87,1167219,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167219.wav,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1167219.npy,Vink,True,0.2846636,0.14262447,0.276083,0.2396132,0.2846636,0.057015806
-90,1186298,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1186298.wav,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1186298.npy,Koolmees,False,0.25196415,0.20080674,0.21247795,0.25196415,0.21049103,0.12426009
-92,1188869,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1188869.wav,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1188869.npy,Vink,True,0.4822896,0.13775465,0.08169077,0.1480782,0.4822896,0.15018673
-100,1088280,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1088280.wav,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1088280.npy,Merel,False,0.22611228,0.22611228,0.1399017,0.20443833,0.2164579,0.21308981
-104,1092252,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1092252.wav,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1092252.npy,Huismus,True,0.2763203,0.08679294,0.25433686,0.22117797,0.16137198,0.2763203
-109,1136480,Huismus,"call, different calls",vogel_dataset_v1/clips_wav/Passer_domesticus/XC1136480.wav,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1136480.npy,Huismus,True,0.5033033,0.07740327,0.10715779,0.12063155,0.19150415,0.5033033
-111,1145202,Huismus,"call, song",vogel_dataset_v1/clips_wav/Passer_domesticus/XC1145202.wav,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1145202.npy,Huismus,True,0.29446357,0.24387501,0.11413757,0.16661356,0.18091033,0.29446357
-122,1157657,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1157657.wav,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1157657.npy,Huismus,True,0.35045514,0.11809557,0.13592625,0.15365449,0.24186854,0.35045514
+dataset_index,xc_id,werkelijk,type_geluid,bestandspad,voorspeld,correct,modelscore,score_merel,score_roodborst,score_koolmees,score_vink,score_huismus
+8,1166831,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1166831.wav,Merel,True,0.98037535,0.98037535,0.0033409104,0.0051975707,0.007835156,0.003251037
+13,1175419,Merel,call,vogel_dataset_v1/clips_wav/Turdus_merula/XC1175419.wav,Roodborst,False,0.57868356,0.019552402,0.57868356,0.12912531,0.07428334,0.19835539
+16,1176188,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1176188.wav,Merel,True,0.9498571,0.9498571,0.008909031,0.017481446,0.011154075,0.012598404
+17,1176189,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1176189.wav,Merel,True,0.95480216,0.95480216,0.010474041,0.006669841,0.01426391,0.01379016
+19,1177393,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1177393.wav,Merel,True,0.6943061,0.6943061,0.1788301,0.040070537,0.06873409,0.018059226
+20,1177549,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1177549.wav,Merel,True,0.96422386,0.96422386,0.009979274,0.007851837,0.014901683,0.003043228
+21,1177923,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1177923.wav,Merel,True,0.85267127,0.85267127,0.030447816,0.065913975,0.04162602,0.009340893
+25,1178391,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1178391.wav,Merel,True,0.862689,0.862689,0.083503745,0.026992684,0.016688421,0.010126051
+26,1179041,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1179041.wav,Merel,True,0.9271733,0.9271733,0.010614534,0.007349959,0.048813306,0.006048902
+34,1180128,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1180128.wav,Merel,True,0.9051159,0.9051159,0.033547215,0.018123098,0.03563674,0.007577026
+37,1186295,Merel,call,vogel_dataset_v1/clips_wav/Turdus_merula/XC1186295.wav,Merel,True,0.7107512,0.7107512,0.029414667,0.1384315,0.02190903,0.099493526
+50,1188548,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1188548.wav,Merel,True,0.9631657,0.9631657,0.0124843,0.005755846,0.016540335,0.0020537197
+52,1188776,Merel,nocturnal flight call,vogel_dataset_v1/clips_wav/Turdus_merula/XC1188776.wav,Roodborst,False,0.49362895,0.09149523,0.49362895,0.2114903,0.13354993,0.06983561
+58,1189286,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189286.wav,Merel,True,0.80757403,0.80757403,0.052807715,0.10036345,0.026591172,0.012663654
+59,1189287,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189287.wav,Merel,True,0.8373936,0.8373936,0.043905523,0.05502029,0.034220066,0.029460473
+68,1189296,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189296.wav,Merel,True,0.866529,0.866529,0.05525605,0.028090676,0.043028675,0.0070957146
+83,1189315,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189315.wav,Merel,True,0.8336891,0.8336891,0.02094898,0.06307516,0.022223419,0.06006342
+85,1189317,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189317.wav,Merel,True,0.7077508,0.7077508,0.06039761,0.14731649,0.038427778,0.046107277
+87,1189319,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189319.wav,Merel,True,0.43467924,0.43467924,0.4043647,0.06517245,0.043139618,0.05264399
+99,1189331,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189331.wav,Merel,True,0.9093542,0.9093542,0.052848596,0.0055695693,0.020990338,0.011237268
+101,1189333,Merel,song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189333.wav,Merel,True,0.80642456,0.80642456,0.021214526,0.07465516,0.03298597,0.06471974
+111,1189702,Merel,nocturnal flight call,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189702.wav,Roodborst,False,0.7247208,0.08929221,0.7247208,0.026982512,0.02404844,0.13495602
+125,1190543,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190543.wav,Merel,True,0.89783704,0.89783704,0.036273822,0.0058564106,0.053051863,0.006980868
+127,1190592,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190592.wav,Merel,True,0.9941451,0.9941451,0.0017066748,0.0012345808,0.0022607923,0.00065291265
+129,1190600,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190600.wav,Merel,True,0.90964353,0.90964353,0.023346722,0.016183473,0.03219236,0.018633878
+130,1191986,Merel,nocturnal flight call,vogel_dataset_v1/clips_wav/Turdus_merula/XC1191986.wav,Vink,False,0.29327112,0.27228266,0.24995737,0.11144479,0.29327112,0.07304405
+136,1194396,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194396.wav,Merel,True,0.9876089,0.9876089,0.004549244,0.004001573,0.0028377105,0.0010025135
+141,1194481,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194481.wav,Merel,True,0.98259765,0.98259765,0.007453748,0.001924294,0.0071978443,0.000826544
+143,1194493,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194493.wav,Merel,True,0.9735988,0.9735988,0.005691356,0.007147286,0.0024596602,0.011102841
+146,1197577,Merel,dawn song,vogel_dataset_v1/clips_wav/Turdus_merula/XC1197577.wav,Merel,True,0.8752415,0.8752415,0.04216341,0.027379606,0.04277812,0.0124374
+150,1059770,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1059770.wav,Huismus,False,0.56214064,0.21776815,0.05384681,0.08081665,0.08542776,0.56214064
+156,1071009,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1071009.wav,Roodborst,True,0.70065486,0.058998823,0.70065486,0.1322543,0.07712299,0.030969018
+170,1079551,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1079551.wav,Koolmees,False,0.38196376,0.1467468,0.26995105,0.38196376,0.15020654,0.051131863
+181,1089324,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1089324.wav,Roodborst,True,0.5283799,0.039302763,0.5283799,0.13508242,0.16849177,0.12874316
+187,1091217,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1091217.wav,Koolmees,False,0.5156436,0.0015417436,0.4083685,0.5156436,0.054216277,0.020229805
+192,1094684,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1094684.wav,Roodborst,True,0.8088114,0.019825246,0.8088114,0.081434764,0.07356282,0.016365726
+199,1101232,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1101232.wav,Koolmees,False,0.61363584,0.006221393,0.1031999,0.61363584,0.16472548,0.11221739
+203,1105416,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105416.wav,Roodborst,True,0.3797854,0.01345689,0.3797854,0.20564944,0.33440545,0.06670278
+206,1105693,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105693.wav,Huismus,False,0.539224,0.006895001,0.12020603,0.11994192,0.21373308,0.539224
+212,1132727,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1132727.wav,Roodborst,True,0.5120873,0.019079147,0.5120873,0.19286218,0.090351,0.18562043
+225,1141104,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1141104.wav,Vink,False,0.6752697,0.0018949165,0.1234512,0.10686245,0.6752697,0.092521824
+229,1142749,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1142749.wav,Huismus,False,0.30675027,0.1307042,0.2571364,0.22715496,0.07825418,0.30675027
+238,1165146,Roodborst,"alarm call, call",vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1165146.wav,Huismus,False,0.8274795,0.0038068881,0.15977517,0.008355764,0.0005827814,0.8274795
+244,1185223,Roodborst,"dawn song, chant d'automne",vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1185223.wav,Vink,False,0.42269146,0.08684751,0.23310344,0.1930054,0.42269146,0.06435221
+247,1185228,Roodborst,"dawn song, chant d'automne",vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1185228.wav,Vink,False,0.44682127,0.008243191,0.31904992,0.035740882,0.44682127,0.19014476
+251,1186394,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186394.wav,Vink,False,0.529367,0.2609204,0.12169561,0.033999152,0.529367,0.054017805
+253,1186726,Roodborst,call,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186726.wav,Huismus,False,0.6021989,0.025806736,0.23977578,0.11217006,0.020048544,0.6021989
+259,1189985,Roodborst,"call, flight call, nocturnal flight call",vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1189985.wav,Huismus,False,0.54966646,0.23951346,0.14576244,0.02095497,0.044102687,0.54966646
+260,1190039,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190039.wav,Roodborst,True,0.4585331,0.028190557,0.4585331,0.20550072,0.18610811,0.12166754
+268,1191081,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191081.wav,Roodborst,True,0.37769783,0.011064574,0.37769783,0.34133372,0.24024786,0.029656034
+270,1191083,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191083.wav,Roodborst,True,0.57789814,0.01956375,0.57789814,0.27922258,0.0769546,0.04636088
+272,1191139,Roodborst,"alarm call, song",vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191139.wav,Koolmees,False,0.4744677,0.17178096,0.19153672,0.4744677,0.09165949,0.07055517
+274,1192854,Roodborst,alarm call,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1192854.wav,Huismus,False,0.4406344,0.0034258645,0.3303541,0.10992567,0.11565997,0.4406344
+282,1196965,Roodborst,"call, song",vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1196965.wav,Roodborst,True,0.46596703,0.0041390858,0.46596703,0.25248268,0.22098331,0.05642789
+285,1197134,Roodborst,call,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197134.wav,Huismus,False,0.5851818,0.027543467,0.19725168,0.1424765,0.047546614,0.5851818
+286,1197137,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197137.wav,Koolmees,False,0.42505205,0.0031444253,0.41890627,0.42505205,0.121561065,0.031336177
+287,1197138,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197138.wav,Vink,False,0.3204479,0.18060757,0.26337406,0.17795256,0.3204479,0.057617888
+288,1197139,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197139.wav,Roodborst,True,0.4448171,0.0022232097,0.4448171,0.3382673,0.12667939,0.08801304
+292,1197153,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197153.wav,Roodborst,True,0.65154177,0.015909456,0.65154177,0.1846039,0.063737966,0.08420694
+293,1197154,Roodborst,song,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197154.wav,Koolmees,False,0.32393515,0.065456726,0.29060817,0.32393515,0.04826498,0.271735
+303,939098,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC939098.wav,Vink,False,0.4046464,0.015695615,0.16040239,0.37548244,0.4046464,0.04377312
+308,956880,Koolmees,"alarm call, call",vogel_dataset_v1/clips_wav/Parus_major/XC956880.wav,Merel,False,0.48372504,0.48372504,0.046802755,0.049037218,0.073593654,0.34684134
+311,956913,Koolmees,alarm call,vogel_dataset_v1/clips_wav/Parus_major/XC956913.wav,Koolmees,True,0.80341333,0.0040789796,0.106409445,0.80341333,0.02932972,0.05676859
+315,962707,Koolmees,"song, Industrial noise, voices",vogel_dataset_v1/clips_wav/Parus_major/XC962707.wav,Koolmees,True,0.51680094,0.021689162,0.16873947,0.51680094,0.22764057,0.065129854
+317,964319,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC964319.wav,Koolmees,True,0.533179,0.001266164,0.15608388,0.533179,0.22486173,0.084609196
+326,978611,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC978611.wav,Roodborst,False,0.5145348,0.00081291434,0.5145348,0.45558432,0.015244049,0.013823939
+331,983564,Koolmees,call,vogel_dataset_v1/clips_wav/Parus_major/XC983564.wav,Koolmees,True,0.79099005,0.004436485,0.09309969,0.79099005,0.051579673,0.059894092
+332,984172,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC984172.wav,Koolmees,True,0.4525203,0.021570172,0.3934898,0.4525203,0.09927521,0.0331444
+338,986235,Koolmees,call,vogel_dataset_v1/clips_wav/Parus_major/XC986235.wav,Koolmees,True,0.55461144,0.02690862,0.14561772,0.55461144,0.04436868,0.22849354
+340,987453,Koolmees,call,vogel_dataset_v1/clips_wav/Parus_major/XC987453.wav,Roodborst,False,0.62833565,0.021806508,0.62833565,0.3241263,0.016129563,0.009602007
+345,988017,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC988017.wav,Roodborst,False,0.5921463,0.008027153,0.5921463,0.17277884,0.048203282,0.1788445
+349,990598,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC990598.wav,Koolmees,True,0.5205998,0.02397982,0.19926588,0.5205998,0.2205202,0.03563429
+350,990694,Koolmees,call,vogel_dataset_v1/clips_wav/Parus_major/XC990694.wav,Vink,False,0.42202386,0.0144939115,0.20229435,0.23561528,0.42202386,0.12557262
+354,994505,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC994505.wav,Roodborst,False,0.39986566,0.030477822,0.39986566,0.2057273,0.28808054,0.07584875
+357,995375,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC995375.wav,Roodborst,False,0.46824118,0.02748576,0.46824118,0.266657,0.0637794,0.17383671
+358,996274,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC996274.wav,Koolmees,True,0.3391681,0.032641757,0.31110635,0.3391681,0.24621847,0.07086524
+365,1039287,Koolmees,"alarm call, call",vogel_dataset_v1/clips_wav/Parus_major/XC1039287.wav,Huismus,False,0.57294685,0.04709877,0.27313983,0.06561956,0.041194912,0.57294685
+370,1049551,Koolmees,"call, social calls",vogel_dataset_v1/clips_wav/Parus_major/XC1049551.wav,Huismus,False,0.43923646,0.06157618,0.13477223,0.32963187,0.034783218,0.43923646
+385,1084325,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC1084325.wav,Koolmees,True,0.3753056,0.17718905,0.246853,0.3753056,0.16917928,0.03147307
+394,1087991,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC1087991.wav,Roodborst,False,0.42470533,0.06323682,0.42470533,0.31168547,0.16341692,0.036955513
+395,1088490,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC1088490.wav,Koolmees,True,0.4545526,0.0014456179,0.30066696,0.4545526,0.22742249,0.015912356
+397,1088904,Koolmees,alarm call,vogel_dataset_v1/clips_wav/Parus_major/XC1088904.wav,Huismus,False,0.6565404,0.02732071,0.18690304,0.075215764,0.0540201,0.6565404
+407,1094420,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC1094420.wav,Koolmees,True,0.53482425,0.033896137,0.21991256,0.53482425,0.12848277,0.08288425
+409,1095855,Koolmees,song,vogel_dataset_v1/clips_wav/Parus_major/XC1095855.wav,Koolmees,True,0.37135014,0.016849482,0.35258722,0.37135014,0.20516568,0.0540475
+430,1163562,Koolmees,call,vogel_dataset_v1/clips_wav/Parus_major/XC1163562.wav,Koolmees,True,0.44216698,0.04489009,0.21063623,0.44216698,0.25240085,0.04990583
+431,1167062,Koolmees,"begging call, call",vogel_dataset_v1/clips_wav/Parus_major/XC1167062.wav,Vink,False,0.5180054,0.09351616,0.18679225,0.16958629,0.5180054,0.032099977
+432,1167063,Koolmees,"begging call, call",vogel_dataset_v1/clips_wav/Parus_major/XC1167063.wav,Vink,False,0.5180054,0.09351616,0.18679225,0.16958629,0.5180054,0.032099977
+435,1167213,Koolmees,"call, song, melodious call",vogel_dataset_v1/clips_wav/Parus_major/XC1167213.wav,Koolmees,True,0.34941095,0.019076863,0.29297113,0.34941095,0.18693137,0.15160973
+443,1185666,Koolmees,"call, subsong",vogel_dataset_v1/clips_wav/Parus_major/XC1185666.wav,Merel,False,0.3139756,0.3139756,0.23529996,0.28376,0.11869402,0.048270352
+444,1186773,Koolmees,"call, song",vogel_dataset_v1/clips_wav/Parus_major/XC1186773.wav,Huismus,False,0.6921361,0.15862064,0.07130784,0.048317987,0.029617455,0.6921361
+455,1006398,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1006398.wav,Roodborst,False,0.58272743,0.0013163901,0.58272743,0.018177086,0.1925231,0.20525596
+456,1006399,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1006399.wav,Koolmees,False,0.45006892,0.009713336,0.12544116,0.45006892,0.20043792,0.21433859
+459,1007226,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1007226.wav,Vink,True,0.7494845,0.015374894,0.16952935,0.014075971,0.7494845,0.05153528
+471,1015826,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1015826.wav,Merel,False,0.341092,0.341092,0.01723902,0.008756688,0.30860263,0.3243097
+473,1026024,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1026024.wav,Vink,True,0.82864344,0.13574472,0.0061483253,0.0033567322,0.82864344,0.026106734
+474,1026028,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1026028.wav,Vink,True,0.70499486,0.23089074,0.01351519,0.0031790745,0.70499486,0.047420163
+483,1073090,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1073090.wav,Koolmees,False,0.31271914,0.24116066,0.06943198,0.31271914,0.2643622,0.11232599
+486,1079230,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1079230.wav,Vink,True,0.8651325,0.016597727,0.050358374,0.00385861,0.8651325,0.064052776
+491,1085461,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1085461.wav,Vink,True,0.39561087,0.11827291,0.24089722,0.09666887,0.39561087,0.14855014
+493,1086079,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1086079.wav,Vink,True,0.5660455,0.018238753,0.27374035,0.09396539,0.5660455,0.048010018
+500,1087372,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1087372.wav,Vink,True,0.3874363,0.0060867765,0.3116844,0.13778706,0.3874363,0.15700549
+506,1090760,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1090760.wav,Vink,True,0.6261201,0.046634436,0.123046204,0.024665572,0.6261201,0.17953368
+513,1091958,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1091958.wav,Vink,True,0.8526621,0.0008928052,0.08488192,0.011539692,0.8526621,0.05002354
+516,1092889,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1092889.wav,Koolmees,False,0.51690453,0.11158128,0.22618942,0.51690453,0.07561551,0.06970929
+517,1093141,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1093141.wav,Vink,True,0.73307544,0.010879118,0.19083215,0.029397637,0.73307544,0.035815667
+526,1097979,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1097979.wav,Vink,True,0.8887527,0.010914136,0.08149612,0.011670346,0.8887527,0.0071666297
+532,1101171,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1101171.wav,Vink,True,0.7862748,0.010034104,0.15034157,0.005559801,0.7862748,0.04778974
+534,1101684,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1101684.wav,Koolmees,False,0.4793092,0.0009162077,0.19565381,0.4793092,0.25702134,0.067099445
+536,1102215,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1102215.wav,Vink,True,0.9440745,0.008158161,0.026974494,0.011674318,0.9440745,0.009118532
+537,1105089,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1105089.wav,Vink,True,0.47984993,0.035134714,0.2711962,0.010551556,0.47984993,0.20326756
+539,1105658,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1105658.wav,Vink,True,0.92553645,0.0034611826,0.041378066,0.0053635202,0.92553645,0.024260793
+548,1134469,Vink,"alarm call, call, typical descending call from the balkans",vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1134469.wav,Koolmees,False,0.5538685,0.05710116,0.2537921,0.5538685,0.10399729,0.031240981
+552,1135886,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1135886.wav,Vink,True,0.71463627,0.084611885,0.08417858,0.009479074,0.71463627,0.107094176
+555,1140338,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1140338.wav,Vink,True,0.80784595,0.014737131,0.06601212,0.009387031,0.80784595,0.1020177
+561,1145351,Vink,"imitation, song",vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1145351.wav,Vink,True,0.44276533,0.0014825491,0.39726627,0.054628123,0.44276533,0.10385771
+563,1145357,Vink,"imitation, song",vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1145357.wav,Vink,True,0.6824709,0.0045301705,0.16258639,0.02575645,0.6824709,0.124656044
+571,1151574,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1151574.wav,Vink,True,0.7380476,0.0074528432,0.089116916,0.015794192,0.7380476,0.1495884
+588,1167219,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167219.wav,Koolmees,False,0.34453708,0.021223428,0.33431983,0.34453708,0.26952836,0.030391293
+592,1188867,Vink,song,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1188867.wav,Vink,True,0.83062285,0.008432386,0.087242395,0.00870142,0.83062285,0.06500099
+597,1194085,Vink,call,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1194085.wav,Koolmees,False,0.4002915,0.14147381,0.2287529,0.4002915,0.14145577,0.088025995
+603,831916,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC831916.wav,Huismus,True,0.62832326,0.0065831942,0.09331643,0.13261296,0.1391642,0.62832326
+605,835064,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC835064.wav,Huismus,True,0.6256484,0.12805006,0.06602193,0.14135396,0.038925666,0.6256484
+607,835068,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC835068.wav,Huismus,True,0.3823515,0.14860526,0.18940115,0.16474326,0.114898846,0.3823515
+608,837455,Huismus,"call, flock; dormitory",vogel_dataset_v1/clips_wav/Passer_domesticus/XC837455.wav,Huismus,True,0.8199467,0.010974651,0.03253272,0.0053243064,0.13122168,0.8199467
+610,842414,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC842414.wav,Vink,False,0.38149583,0.007832742,0.09749305,0.23111032,0.38149583,0.2820681
+617,881741,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC881741.wav,Vink,False,0.33116755,0.01842175,0.2733489,0.19870414,0.33116755,0.17835768
+626,901051,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901051.wav,Huismus,True,0.40621585,0.016897675,0.103120476,0.17299323,0.30077285,0.40621585
+642,913337,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC913337.wav,Huismus,True,0.8025442,0.00080451765,0.056226164,0.015871685,0.1245535,0.8025442
+646,918888,Huismus,"begging call, call",vogel_dataset_v1/clips_wav/Passer_domesticus/XC918888.wav,Huismus,True,0.8592016,0.006481711,0.07149031,0.057209138,0.0056171296,0.8592016
+649,922539,Huismus,"call, song",vogel_dataset_v1/clips_wav/Passer_domesticus/XC922539.wav,Koolmees,False,0.41100484,0.015387985,0.17745006,0.41100484,0.104877286,0.2912798
+650,922542,Huismus,"call, song",vogel_dataset_v1/clips_wav/Passer_domesticus/XC922542.wav,Huismus,True,0.6672679,0.0009918284,0.17360952,0.03759254,0.12053826,0.6672679
+659,926987,Huismus,"call, wing beat",vogel_dataset_v1/clips_wav/Passer_domesticus/XC926987.wav,Huismus,True,0.91543674,0.014213354,0.0073242197,0.00228466,0.060741086,0.91543674
+682,996901,Huismus,"begging call, call",vogel_dataset_v1/clips_wav/Passer_domesticus/XC996901.wav,Huismus,True,0.6515383,0.0041161445,0.24821983,0.062636435,0.0334892,0.6515383
+683,996902,Huismus,"begging call, call",vogel_dataset_v1/clips_wav/Passer_domesticus/XC996902.wav,Huismus,True,0.7578238,0.0022706946,0.20710109,0.023828158,0.008976255,0.7578238
+685,996905,Huismus,"begging call, call",vogel_dataset_v1/clips_wav/Passer_domesticus/XC996905.wav,Huismus,True,0.71854067,0.017146748,0.17412415,0.075606585,0.014581804,0.71854067
+687,997014,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC997014.wav,Vink,False,0.40767738,0.02083623,0.21432894,0.20345837,0.40767738,0.15369901
+688,997054,Huismus,"call, song",vogel_dataset_v1/clips_wav/Passer_domesticus/XC997054.wav,Huismus,True,0.72851115,0.0017947806,0.048148315,0.013133261,0.20841254,0.72851115
+689,997055,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC997055.wav,Vink,False,0.7984156,0.05347753,0.0756362,0.0048151123,0.7984156,0.06765548
+691,1005437,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1005437.wav,Koolmees,False,0.3270934,0.013699134,0.13526796,0.3270934,0.31477487,0.20916466
+703,1062518,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1062518.wav,Huismus,True,0.5422583,0.11855407,0.10675388,0.13239525,0.10003845,0.5422583
+705,1068482,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1068482.wav,Vink,False,0.38944593,0.04440582,0.18949173,0.18126881,0.38944593,0.19538768
+708,1075316,Huismus,begging call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1075316.wav,Huismus,True,0.41935098,0.012998967,0.20758921,0.2541909,0.10586993,0.41935098
+714,1077522,Huismus,"call, traffic noise, ",vogel_dataset_v1/clips_wav/Passer_domesticus/XC1077522.wav,Koolmees,False,0.31898186,0.08039875,0.19210026,0.31898186,0.24789163,0.16062745
+717,1082700,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1082700.wav,Vink,False,0.35975718,0.058424182,0.086113326,0.27017218,0.35975718,0.22553311
+719,1082761,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1082761.wav,Koolmees,False,0.31522065,0.10160756,0.13298053,0.31522065,0.29748455,0.15270662
+722,1085990,Huismus,"call, song, Courtship display at the nest",vogel_dataset_v1/clips_wav/Passer_domesticus/XC1085990.wav,Koolmees,False,0.35809365,0.020294458,0.29451358,0.35809365,0.29343778,0.03366056
+726,1089317,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1089317.wav,Roodborst,False,0.51781297,0.039925545,0.51781297,0.18605866,0.14454678,0.111656085
+730,1096343,Huismus,"call, song",vogel_dataset_v1/clips_wav/Passer_domesticus/XC1096343.wav,Huismus,True,0.9006992,0.001124724,0.028708924,0.006607465,0.0628597,0.9006992
+744,1152785,Huismus,song,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1152785.wav,Huismus,True,0.41942167,0.05603947,0.21093819,0.15422465,0.159376,0.41942167
+746,1156447,Huismus,call,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1156447.wav,Huismus,True,0.4039049,0.10879012,0.14715174,0.19986995,0.1402833,0.4039049

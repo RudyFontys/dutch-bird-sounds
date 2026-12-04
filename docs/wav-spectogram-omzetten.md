@@ -1,5 +1,30 @@
 
-# .wav-clips omzetten naar .npy Spectrogrammen
+# WAV-clips omzetten naar spectrogrammen
+
+## Huidige werkwijze: conversie in het notebook
+
+In `vogelgeluiden_baseline_v1.ipynb` maakt `maak_spectrogram` rechtstreeks uit
+één WAV-clip een log-Mel-spectrogram. `VogelDataset.__getitem__` roept deze functie
+aan zodra de DataLoader een sample nodig heeft. Er worden geen `.npy`-bestanden
+opgeslagen en er is geen spectrogramcache voor de hele dataset in het geheugen.
+Dit bespaart opslagruimte en kost extra conversietijd per epoch.
+
+De instellingen staan bovenaan het notebook: standaard 22.050 Hz, vier seconden,
+128 Mel-banden, FFT-venster 2048 en stapgrootte 512. De normalisatie naar [0, 1]
+is dezelfde als bij het vroegere exportscript. Een aparte controle berekent
+vooraf de hashes, zodat duplicaten bij de verdeling in dezelfde set blijven.
+
+Benodigd zijn `vogel_dataset_v1/dataset_v1.csv` en de WAV-bestanden waarnaar
+`bestandspad` verwijst. `spec_pad`, `spectrograms_npy/` en `raw_mp3/` zijn niet
+nodig voor het notebook. Bewaar originele MP3's alleen als je later zonder opnieuw
+downloaden andere fragmenten wilt knippen. Voer na aanpassingen in de dataset
+of de instellingen alle notebookcellen opnieuw uit.
+
+## Eerdere werkwijze: spectrogrammen als bestanden exporteren
+
+De voorbeelden hieronder documenteren de eerdere aanpak. `convert.py` blijft
+beschikbaar als je expliciet `.npy`-bestanden wilt exporteren; voor het huidige
+notebook hoef je dit script niet uit te voeren.
 
 Hieronder staat het vervolgscript dat de dataset_v1.csv uitleest, elke .wav-clip omzet naar een gestandaardiseerd Log-Mel Spectrogram (shape: 128 x 173), en de CSV bijwerkt met het pad naar de nieuwe .npy-bestanden.
 

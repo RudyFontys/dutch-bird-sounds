@@ -6,12 +6,12 @@ import pandas as pd
 import librosa
 import soundfile as sf
 
-API_KEY = "Hier dus je EIGEN gratis API key van Xeno Canto invullen"
+API_KEY = "6e3e58363b6ff58fbb2bf5f21a9b7fce07f6b794"
 OUTPUT_DIR = "vogel_dataset_v1"
 RAW_DIR = os.path.join(OUTPUT_DIR, "raw_mp3")
 PROCESSED_DIR = os.path.join(OUTPUT_DIR, "clips_wav")
 
-AANTAL_PER_SOORT = 25
+AANTAL_PER_SOORT = 150
 TARGET_SR = 22050       # Standaard sample rate voor veel audio-AI modellen
 CLIP_DUUR = 4.0         # 4 seconden (valt mooi tussen 3-5 sec)
 TARGET_SAMPLES = int(TARGET_SR * CLIP_DUUR)

@@ -1,14 +1,14 @@
 {
-  "test_aantal": 25,
-  "test_correct": 11,
-  "test_loss": 1.387472333908081,
-  "accuracy": 0.44,
-  "macro_precision": 0.41460317460317453,
-  "macro_recall": 0.44000000000000006,
-  "macro_f1": 0.40428571428571425,
+  "test_aantal": 150,
+  "test_correct": 90,
+  "test_loss": 0.9586263132095337,
+  "accuracy": 0.6,
+  "macro_precision": 0.6003238583410997,
+  "macro_recall": 0.6000000000000001,
+  "macro_f1": 0.5965822860295821,
   "willekeurig_accuracy_verwachting": 0.2,
   "meerderheid_accuracy": 0.2,
   "beste_epoch": 30,
-  "beste_validatieloss": 1.4347481966018676,
-  "trainingstijd_seconden": 4.234035931999642
+  "beste_validatieloss": 1.0477342557907106,
+  "trainingstijd_seconden": 153.7327801069987
 }

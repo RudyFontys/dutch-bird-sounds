@@ -1,126 +1,751 @@
-xc_id,label_id,klasse,bestandspad,sample_rate,duur_sec,kwaliteit,type_geluid,spec_pad
-1194735,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194735.wav,22050,4.0,A,alarm call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194735.npy
-1194734,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194734.wav,22050,4.0,A,alarm call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194734.npy
-1194733,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194733.wav,22050,4.0,A,alarm call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194733.npy
-1194493,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194493.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194493.npy
-1194492,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194492.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194492.npy
-1194484,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194484.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194484.npy
-1194481,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194481.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194481.npy
-1194468,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194468.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194468.npy
-1194463,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194463.wav,22050,4.0,A,alarm call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194463.npy
-1194451,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194451.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194451.npy
-1194438,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194438.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194438.npy
-1194420,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194420.wav,22050,4.0,A,alarm call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194420.npy
-1194406,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194406.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194406.npy
-1194404,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194404.wav,22050,4.0,A,nocturnal flight call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194404.npy
-1194401,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194401.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194401.npy
-1194396,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194396.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194396.npy
-1194392,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194392.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194392.npy
-1194346,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194346.wav,22050,4.0,A,nocturnal flight call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1194346.npy
-1193767,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1193767.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1193767.npy
-1193368,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1193368.wav,22050,4.0,A,"alarm call, call",vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1193368.npy
-1192836,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1192836.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1192836.npy
-1191997,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1191997.wav,22050,4.0,A,nocturnal flight call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1191997.npy
-1191990,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1191990.wav,22050,4.0,A,nocturnal flight call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1191990.npy
-1191986,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1191986.wav,22050,4.0,A,nocturnal flight call,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1191986.npy
-1190600,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190600.wav,22050,4.0,A,dawn song,vogel_dataset_v1/spectrograms_npy/Turdus_merula/XC1190600.npy
-1195214,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1195214.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1195214.npy
-1194890,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194890.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1194890.npy
-1194888,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194888.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1194888.npy
-1194152,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194152.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1194152.npy
-1194141,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194141.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1194141.npy
-1194076,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194076.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1194076.npy
-1193987,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1193987.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1193987.npy
-1193577,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1193577.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1193577.npy
-1192854,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1192854.wav,22050,4.0,A,alarm call,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1192854.npy
-1192442,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1192442.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1192442.npy
-1191139,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191139.wav,22050,4.0,A,"alarm call, song",vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191139.npy
-1191084,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191084.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191084.npy
-1191083,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191083.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191083.npy
-1191082,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191082.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191082.npy
-1191081,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191081.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191081.npy
-1191080,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191080.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191080.npy
-1191078,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191078.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191078.npy
-1191077,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191077.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191077.npy
-1191076,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191076.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1191076.npy
-1190442,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190442.wav,22050,4.0,A,nocturnal flight call,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1190442.npy
-1190377,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190377.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1190377.npy
-1190353,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190353.wav,22050,4.0,A,nocturnal flight call,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1190353.npy
-1190039,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190039.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1190039.npy
-1189985,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1189985.wav,22050,4.0,A,"call, flight call, nocturnal flight call",vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1189985.npy
-1189418,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1189418.wav,22050,4.0,A,nocturnal flight call,vogel_dataset_v1/spectrograms_npy/Erithacus_rubecula/XC1189418.npy
-1194831,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1194831.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1194831.npy
-1193866,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1193866.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1193866.npy
-1193403,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1193403.wav,22050,4.0,A,"call, flight call",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1193403.npy
-1186773,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1186773.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1186773.npy
-1185666,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1185666.wav,22050,4.0,A,"call, subsong",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1185666.npy
-1185198,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1185198.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1185198.npy
-1184685,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1184685.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1184685.npy
-1182374,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1182374.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1182374.npy
-1181778,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1181778.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1181778.npy
-1169119,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1169119.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1169119.npy
-1167229,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167229.wav,22050,4.0,A,"call, song, melodious call",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167229.npy
-1167218,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167218.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167218.npy
-1167213,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167213.wav,22050,4.0,A,"call, song, melodious call",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167213.npy
-1167212,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167212.wav,22050,4.0,A,"call, song, melodious call",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167212.npy
-1167209,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167209.wav,22050,4.0,A,"call, chaffinch-like call",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167209.npy
-1167063,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167063.wav,22050,4.0,A,"begging call, call",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167063.npy
-1167062,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167062.wav,22050,4.0,A,"begging call, call",vogel_dataset_v1/spectrograms_npy/Parus_major/XC1167062.npy
-1163562,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1163562.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1163562.npy
-1155812,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1155812.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1155812.npy
-1152620,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1152620.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1152620.npy
-1152300,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1152300.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1152300.npy
-1152246,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1152246.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1152246.npy
-1151595,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1151595.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1151595.npy
-1141953,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1141953.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1141953.npy
-1141773,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1141773.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Parus_major/XC1141773.npy
-1195213,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1195213.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1195213.npy
-1195212,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1195212.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1195212.npy
-1194085,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1194085.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1194085.npy
-1193898,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1193898.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1193898.npy
-1193263,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1193263.wav,22050,4.0,A,"call, ""zit"" and ""tew"" calls",vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1193263.npy
-1193077,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1193077.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1193077.npy
-1190050,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1190050.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1190050.npy
-1188869,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1188869.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1188869.npy
-1188867,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1188867.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1188867.npy
-1186298,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1186298.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1186298.npy
-1181773,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1181773.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1181773.npy
-1179616,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1179616.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1179616.npy
-1167219,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167219.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1167219.npy
-1167182,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167182.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1167182.npy
-1167181,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167181.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1167181.npy
-1167065,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167065.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1167065.npy
-1163567,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1163567.wav,22050,4.0,A,"call, ""rain call""",vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1163567.npy
-1156200,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1156200.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1156200.npy
-1156198,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1156198.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1156198.npy
-1156197,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1156197.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1156197.npy
-1152733,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152733.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1152733.npy
-1152618,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152618.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1152618.npy
-1152309,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152309.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1152309.npy
-1152306,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152306.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1152306.npy
-1152297,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152297.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Fringilla_coelebs/XC1152297.npy
-1175751,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1175751.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1175751.npy
-1167340,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1167340.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1167340.npy
-1157657,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1157657.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1157657.npy
-1156447,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1156447.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1156447.npy
-1156445,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1156445.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1156445.npy
-1152785,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1152785.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1152785.npy
-1152146,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1152146.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1152146.npy
-1152144,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1152144.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1152144.npy
-1151383,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1151383.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1151383.npy
-1151381,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1151381.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1151381.npy
-1151083,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1151083.wav,22050,4.0,A,"call, song, Excited male calls",vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1151083.npy
-1145371,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1145371.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1145371.npy
-1145322,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1145322.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1145322.npy
-1145202,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1145202.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1145202.npy
-1138674,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1138674.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1138674.npy
-1136480,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1136480.wav,22050,4.0,A,"call, different calls",vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1136480.npy
-1136052,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1136052.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1136052.npy
-1104607,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1104607.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1104607.npy
-1103781,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1103781.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1103781.npy
-1096343,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1096343.wav,22050,4.0,A,"call, song",vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1096343.npy
-1092252,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1092252.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1092252.npy
-1092251,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1092251.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1092251.npy
-1092250,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1092250.wav,22050,4.0,A,call,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1092250.npy
-1089317,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1089317.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1089317.npy
-1088280,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1088280.wav,22050,4.0,A,song,vogel_dataset_v1/spectrograms_npy/Passer_domesticus/XC1088280.npy
+xc_id,label_id,klasse,bestandspad,sample_rate,duur_sec,kwaliteit,type_geluid
+1198561,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1198561.wav,22050,4.0,A,"uncertain, background cars and crows"
+1197610,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1197610.wav,22050,4.0,A,"call, ""tek-tek"" call"
+1197589,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1197589.wav,22050,4.0,A,dawn song
+1197577,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1197577.wav,22050,4.0,A,dawn song
+1197555,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1197555.wav,22050,4.0,A,dawn song
+1197551,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1197551.wav,22050,4.0,A,dawn song
+1194493,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194493.wav,22050,4.0,A,dawn song
+1194484,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194484.wav,22050,4.0,A,dawn song
+1194481,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194481.wav,22050,4.0,A,dawn song
+1194468,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194468.wav,22050,4.0,A,dawn song
+1194451,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194451.wav,22050,4.0,A,dawn song
+1194406,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194406.wav,22050,4.0,A,dawn song
+1194401,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194401.wav,22050,4.0,A,dawn song
+1194396,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1194396.wav,22050,4.0,A,dawn song
+1193767,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1193767.wav,22050,4.0,A,call
+1193368,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1193368.wav,22050,4.0,A,"alarm call, call"
+1192836,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1192836.wav,22050,4.0,A,song
+1191997,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1191997.wav,22050,4.0,A,nocturnal flight call
+1191990,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1191990.wav,22050,4.0,A,nocturnal flight call
+1191986,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1191986.wav,22050,4.0,A,nocturnal flight call
+1190600,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190600.wav,22050,4.0,A,dawn song
+1190593,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190593.wav,22050,4.0,A,dawn song
+1190592,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190592.wav,22050,4.0,A,dawn song
+1190545,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190545.wav,22050,4.0,A,dawn song
+1190543,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190543.wav,22050,4.0,A,dawn song
+1190542,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190542.wav,22050,4.0,A,dawn song
+1190537,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190537.wav,22050,4.0,A,dawn song
+1190532,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190532.wav,22050,4.0,A,dawn song
+1190508,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190508.wav,22050,4.0,A,dawn song
+1190502,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190502.wav,22050,4.0,A,dawn song
+1190500,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190500.wav,22050,4.0,A,dawn song
+1190499,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190499.wav,22050,4.0,A,dawn song
+1190445,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190445.wav,22050,4.0,A,nocturnal flight call
+1190438,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190438.wav,22050,4.0,A,nocturnal flight call
+1190323,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1190323.wav,22050,4.0,A,nocturnal flight call
+1189984,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189984.wav,22050,4.0,A,"call, flight call, nocturnal flight call"
+1189736,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189736.wav,22050,4.0,A,nocturnal flight call
+1189720,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189720.wav,22050,4.0,A,nocturnal flight call
+1189702,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189702.wav,22050,4.0,A,nocturnal flight call
+1189622,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189622.wav,22050,4.0,A,nocturnal flight call
+1189342,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189342.wav,22050,4.0,A,song
+1189341,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189341.wav,22050,4.0,A,song
+1189339,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189339.wav,22050,4.0,A,song
+1189338,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189338.wav,22050,4.0,A,song
+1189337,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189337.wav,22050,4.0,A,song
+1189336,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189336.wav,22050,4.0,A,song
+1189335,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189335.wav,22050,4.0,A,song
+1189334,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189334.wav,22050,4.0,A,song
+1189333,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189333.wav,22050,4.0,A,song
+1189332,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189332.wav,22050,4.0,A,song
+1189331,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189331.wav,22050,4.0,A,song
+1189330,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189330.wav,22050,4.0,A,song
+1189329,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189329.wav,22050,4.0,A,song
+1189328,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189328.wav,22050,4.0,A,song
+1189327,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189327.wav,22050,4.0,A,song
+1189326,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189326.wav,22050,4.0,A,song
+1189325,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189325.wav,22050,4.0,A,song
+1189324,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189324.wav,22050,4.0,A,song
+1189323,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189323.wav,22050,4.0,A,song
+1189322,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189322.wav,22050,4.0,A,song
+1189321,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189321.wav,22050,4.0,A,song
+1189320,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189320.wav,22050,4.0,A,song
+1189319,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189319.wav,22050,4.0,A,song
+1189318,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189318.wav,22050,4.0,A,song
+1189317,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189317.wav,22050,4.0,A,song
+1189316,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189316.wav,22050,4.0,A,song
+1189315,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189315.wav,22050,4.0,A,song
+1189314,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189314.wav,22050,4.0,A,song
+1189313,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189313.wav,22050,4.0,A,song
+1189312,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189312.wav,22050,4.0,A,song
+1189309,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189309.wav,22050,4.0,A,song
+1189306,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189306.wav,22050,4.0,A,song
+1189305,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189305.wav,22050,4.0,A,song
+1189304,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189304.wav,22050,4.0,A,song
+1189303,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189303.wav,22050,4.0,A,song
+1189302,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189302.wav,22050,4.0,A,song
+1189301,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189301.wav,22050,4.0,A,song
+1189300,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189300.wav,22050,4.0,A,song
+1189299,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189299.wav,22050,4.0,A,song
+1189298,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189298.wav,22050,4.0,A,song
+1189297,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189297.wav,22050,4.0,A,song
+1189296,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189296.wav,22050,4.0,A,song
+1189295,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189295.wav,22050,4.0,A,song
+1189294,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189294.wav,22050,4.0,A,song
+1189293,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189293.wav,22050,4.0,A,song
+1189292,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189292.wav,22050,4.0,A,song
+1189291,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189291.wav,22050,4.0,A,song
+1189290,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189290.wav,22050,4.0,A,song
+1189289,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189289.wav,22050,4.0,A,song
+1189288,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189288.wav,22050,4.0,A,song
+1189287,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189287.wav,22050,4.0,A,song
+1189286,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189286.wav,22050,4.0,A,song
+1189285,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189285.wav,22050,4.0,A,song
+1189284,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189284.wav,22050,4.0,A,song
+1189283,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189283.wav,22050,4.0,A,song
+1189282,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189282.wav,22050,4.0,A,song
+1189281,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1189281.wav,22050,4.0,A,song
+1188776,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1188776.wav,22050,4.0,A,nocturnal flight call
+1188549,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1188549.wav,22050,4.0,A,dawn song
+1188548,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1188548.wav,22050,4.0,A,dawn song
+1187988,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1187988.wav,22050,4.0,A,nocturnal flight call
+1187957,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1187957.wav,22050,4.0,A,alarm call
+1187344,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1187344.wav,22050,4.0,A,dawn song
+1187176,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1187176.wav,22050,4.0,A,dawn song
+1187152,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1187152.wav,22050,4.0,A,dawn song
+1187138,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1187138.wav,22050,4.0,A,dawn song
+1187136,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1187136.wav,22050,4.0,A,dawn song
+1186957,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1186957.wav,22050,4.0,A,dawn song
+1186950,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1186950.wav,22050,4.0,A,dawn song
+1186941,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1186941.wav,22050,4.0,A,dawn song
+1186934,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1186934.wav,22050,4.0,A,dawn song
+1186902,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1186902.wav,22050,4.0,A,dawn song
+1186295,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1186295.wav,22050,4.0,A,call
+1185775,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1185775.wav,22050,4.0,A,alarm call
+1184001,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1184001.wav,22050,4.0,A,call
+1180128,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1180128.wav,22050,4.0,A,dawn song
+1180025,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1180025.wav,22050,4.0,A,dawn song
+1180001,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1180001.wav,22050,4.0,A,dawn song
+1179987,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1179987.wav,22050,4.0,A,dawn song
+1179977,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1179977.wav,22050,4.0,A,dawn song
+1179071,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1179071.wav,22050,4.0,A,dawn song
+1179058,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1179058.wav,22050,4.0,A,dawn song
+1179054,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1179054.wav,22050,4.0,A,dawn song
+1179041,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1179041.wav,22050,4.0,A,dawn song
+1178391,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1178391.wav,22050,4.0,A,dawn song
+1178389,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1178389.wav,22050,4.0,A,dawn song
+1178386,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1178386.wav,22050,4.0,A,dawn song
+1178336,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1178336.wav,22050,4.0,A,dawn song
+1177923,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1177923.wav,22050,4.0,A,dawn song
+1177549,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1177549.wav,22050,4.0,A,dawn song
+1177393,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1177393.wav,22050,4.0,A,dawn song
+1176191,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1176191.wav,22050,4.0,A,dawn song
+1176189,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1176189.wav,22050,4.0,A,dawn song
+1176188,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1176188.wav,22050,4.0,A,dawn song
+1175964,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1175964.wav,22050,4.0,A,dawn song
+1175963,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1175963.wav,22050,4.0,A,dawn song
+1175419,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1175419.wav,22050,4.0,A,call
+1175418,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1175418.wav,22050,4.0,A,call
+1169928,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1169928.wav,22050,4.0,A,dawn song
+1166885,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1166885.wav,22050,4.0,A,dawn song
+1166842,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1166842.wav,22050,4.0,A,dawn song
+1166831,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1166831.wav,22050,4.0,A,dawn song
+1165101,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1165101.wav,22050,4.0,A,song
+1164192,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1164192.wav,22050,4.0,A,song
+1163364,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1163364.wav,22050,4.0,A,call
+1156705,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1156705.wav,22050,4.0,A,song
+1156704,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1156704.wav,22050,4.0,A,song
+1156522,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1156522.wav,22050,4.0,A,song
+1156518,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1156518.wav,22050,4.0,A,song
+1156517,0,Turdus merula,vogel_dataset_v1/clips_wav/Turdus_merula/XC1156517.wav,22050,4.0,A,song
+1198624,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1198624.wav,22050,4.0,A,call
+1197631,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197631.wav,22050,4.0,A,call
+1197570,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197570.wav,22050,4.0,A,song
+1197157,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197157.wav,22050,4.0,A,"call, song"
+1197156,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197156.wav,22050,4.0,A,song
+1197155,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197155.wav,22050,4.0,A,song
+1197154,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197154.wav,22050,4.0,A,song
+1197153,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197153.wav,22050,4.0,A,song
+1197142,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197142.wav,22050,4.0,A,song
+1197141,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197141.wav,22050,4.0,A,"call, song"
+1197140,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197140.wav,22050,4.0,A,song
+1197139,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197139.wav,22050,4.0,A,song
+1197138,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197138.wav,22050,4.0,A,song
+1197137,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197137.wav,22050,4.0,A,song
+1197134,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1197134.wav,22050,4.0,A,call
+1196967,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1196967.wav,22050,4.0,A,call
+1196966,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1196966.wav,22050,4.0,A,"call, song"
+1196965,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1196965.wav,22050,4.0,A,"call, song"
+1195816,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1195816.wav,22050,4.0,A,song
+1194890,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194890.wav,22050,4.0,A,song
+1194888,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194888.wav,22050,4.0,A,song
+1194152,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194152.wav,22050,4.0,A,call
+1194141,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194141.wav,22050,4.0,A,call
+1194076,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1194076.wav,22050,4.0,A,song
+1193577,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1193577.wav,22050,4.0,A,song
+1192854,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1192854.wav,22050,4.0,A,alarm call
+1192442,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1192442.wav,22050,4.0,A,call
+1191139,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191139.wav,22050,4.0,A,"alarm call, song"
+1191084,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191084.wav,22050,4.0,A,song
+1191083,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191083.wav,22050,4.0,A,song
+1191082,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191082.wav,22050,4.0,A,song
+1191081,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191081.wav,22050,4.0,A,song
+1191080,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191080.wav,22050,4.0,A,"call, song"
+1191078,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191078.wav,22050,4.0,A,song
+1191077,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191077.wav,22050,4.0,A,song
+1191076,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1191076.wav,22050,4.0,A,"call, song"
+1190442,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190442.wav,22050,4.0,A,nocturnal flight call
+1190377,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190377.wav,22050,4.0,A,call
+1190353,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190353.wav,22050,4.0,A,nocturnal flight call
+1190039,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1190039.wav,22050,4.0,A,song
+1189985,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1189985.wav,22050,4.0,A,"call, flight call, nocturnal flight call"
+1189418,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1189418.wav,22050,4.0,A,nocturnal flight call
+1189389,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1189389.wav,22050,4.0,A,nocturnal flight call
+1187984,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1187984.wav,22050,4.0,A,nocturnal flight call
+1187677,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1187677.wav,22050,4.0,A,nocturnal flight call
+1186858,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186858.wav,22050,4.0,A,"call, song"
+1186726,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186726.wav,22050,4.0,A,call
+1186454,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186454.wav,22050,4.0,A,song
+1186394,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186394.wav,22050,4.0,A,song
+1186326,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186326.wav,22050,4.0,A,song
+1186059,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186059.wav,22050,4.0,A,song
+1186055,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1186055.wav,22050,4.0,A,"call, song, high-pitched call ""sit"""
+1185228,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1185228.wav,22050,4.0,A,"dawn song, chant d'automne"
+1185226,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1185226.wav,22050,4.0,A,"dawn song, chant d'automne"
+1185224,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1185224.wav,22050,4.0,A,"dawn song, chant d'automne"
+1185223,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1185223.wav,22050,4.0,A,"dawn song, chant d'automne"
+1185219,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1185219.wav,22050,4.0,A,"dawn song, chant d'automne"
+1181903,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1181903.wav,22050,4.0,A,song
+1181902,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1181902.wav,22050,4.0,A,song
+1179431,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1179431.wav,22050,4.0,A,"song, wingbeats"
+1165259,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1165259.wav,22050,4.0,A,call
+1165146,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1165146.wav,22050,4.0,A,"alarm call, call"
+1156419,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1156419.wav,22050,4.0,A,
+1153789,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1153789.wav,22050,4.0,A,song
+1152453,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1152453.wav,22050,4.0,A,song
+1151404,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1151404.wav,22050,4.0,A,song
+1150191,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1150191.wav,22050,4.0,A,song
+1146152,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1146152.wav,22050,4.0,A,call
+1145251,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1145251.wav,22050,4.0,A,song
+1144826,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1144826.wav,22050,4.0,A,song
+1142749,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1142749.wav,22050,4.0,A,song
+1142748,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1142748.wav,22050,4.0,A,song
+1142571,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1142571.wav,22050,4.0,A,song
+1142082,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1142082.wav,22050,4.0,A,song
+1141104,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1141104.wav,22050,4.0,A,song
+1141100,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1141100.wav,22050,4.0,A,song
+1141058,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1141058.wav,22050,4.0,A,song
+1140292,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1140292.wav,22050,4.0,A,song
+1139456,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1139456.wav,22050,4.0,A,song
+1139455,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1139455.wav,22050,4.0,A,song
+1139453,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1139453.wav,22050,4.0,A,song
+1138579,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1138579.wav,22050,4.0,A,song
+1138012,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1138012.wav,22050,4.0,A,song
+1137570,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1137570.wav,22050,4.0,A,song
+1136788,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1136788.wav,22050,4.0,A,song
+1133793,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1133793.wav,22050,4.0,A,song
+1133791,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1133791.wav,22050,4.0,A,song
+1132727,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1132727.wav,22050,4.0,A,song
+1110152,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1110152.wav,22050,4.0,A,song
+1107234,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1107234.wav,22050,4.0,A,song
+1106341,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1106341.wav,22050,4.0,A,song
+1105745,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105745.wav,22050,4.0,A,song
+1105694,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105694.wav,22050,4.0,A,song
+1105693,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105693.wav,22050,4.0,A,song
+1105531,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105531.wav,22050,4.0,A,"song, distress call"
+1105530,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105530.wav,22050,4.0,A,"call, distress call"
+1105416,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105416.wav,22050,4.0,A,song
+1105322,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1105322.wav,22050,4.0,A,song
+1104638,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1104638.wav,22050,4.0,A,song
+1104628,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1104628.wav,22050,4.0,A,song
+1101232,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1101232.wav,22050,4.0,A,song
+1099323,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1099323.wav,22050,4.0,A,song
+1099194,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1099194.wav,22050,4.0,A,song
+1097262,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1097262.wav,22050,4.0,A,song
+1096263,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1096263.wav,22050,4.0,A,song
+1096004,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1096004.wav,22050,4.0,A,"song, subsong"
+1095027,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1095027.wav,22050,4.0,A,song
+1094684,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1094684.wav,22050,4.0,A,song
+1094683,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1094683.wav,22050,4.0,A,song
+1094682,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1094682.wav,22050,4.0,A,song
+1092679,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1092679.wav,22050,4.0,A,song
+1092189,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1092189.wav,22050,4.0,A,song
+1091217,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1091217.wav,22050,4.0,A,song
+1090817,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1090817.wav,22050,4.0,A,song
+1090744,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1090744.wav,22050,4.0,A,song
+1090446,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1090446.wav,22050,4.0,A,song
+1089386,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1089386.wav,22050,4.0,A,dawn song
+1089325,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1089325.wav,22050,4.0,A,song
+1089324,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1089324.wav,22050,4.0,A,song
+1088898,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1088898.wav,22050,4.0,A,song
+1085921,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1085921.wav,22050,4.0,A,song
+1085052,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1085052.wav,22050,4.0,A,song
+1084677,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1084677.wav,22050,4.0,A,song
+1084675,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1084675.wav,22050,4.0,A,song
+1084221,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1084221.wav,22050,4.0,A,song
+1083629,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1083629.wav,22050,4.0,A,song
+1081075,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1081075.wav,22050,4.0,A,"duet, song"
+1080724,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1080724.wav,22050,4.0,A,song
+1080723,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1080723.wav,22050,4.0,A,song
+1079551,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1079551.wav,22050,4.0,A,song
+1079296,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1079296.wav,22050,4.0,A,song
+1079294,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1079294.wav,22050,4.0,A,song
+1079204,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1079204.wav,22050,4.0,A,song
+1079200,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1079200.wav,22050,4.0,A,song
+1079199,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1079199.wav,22050,4.0,A,song
+1079197,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1079197.wav,22050,4.0,A,"call, song"
+1078398,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1078398.wav,22050,4.0,A,song
+1075739,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1075739.wav,22050,4.0,A,song
+1075712,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1075712.wav,22050,4.0,A,call
+1075314,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1075314.wav,22050,4.0,A,"song, Traffic Noise"
+1075203,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1075203.wav,22050,4.0,A,song
+1074568,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1074568.wav,22050,4.0,A,call
+1072480,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1072480.wav,22050,4.0,A,song
+1071009,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1071009.wav,22050,4.0,A,song
+1069834,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1069834.wav,22050,4.0,A,song
+1067655,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1067655.wav,22050,4.0,A,song
+1065556,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1065556.wav,22050,4.0,A,call
+1064850,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1064850.wav,22050,4.0,A,"call, song"
+1062223,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1062223.wav,22050,4.0,A,song
+1059770,1,Erithacus rubecula,vogel_dataset_v1/clips_wav/Erithacus_rubecula/XC1059770.wav,22050,4.0,A,song
+1198167,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1198167.wav,22050,4.0,A,call
+1198166,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1198166.wav,22050,4.0,A,call
+1198164,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1198164.wav,22050,4.0,A,call
+1196264,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1196264.wav,22050,4.0,A,call
+1194831,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1194831.wav,22050,4.0,A,call
+1186773,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1186773.wav,22050,4.0,A,"call, song"
+1185666,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1185666.wav,22050,4.0,A,"call, subsong"
+1185198,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1185198.wav,22050,4.0,A,call
+1184685,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1184685.wav,22050,4.0,A,call
+1182374,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1182374.wav,22050,4.0,A,call
+1181778,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1181778.wav,22050,4.0,A,call
+1169119,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1169119.wav,22050,4.0,A,"call, song"
+1167229,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167229.wav,22050,4.0,A,"call, song, melodious call"
+1167218,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167218.wav,22050,4.0,A,song
+1167213,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167213.wav,22050,4.0,A,"call, song, melodious call"
+1167212,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167212.wav,22050,4.0,A,"call, song, melodious call"
+1167209,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167209.wav,22050,4.0,A,"call, chaffinch-like call"
+1167063,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167063.wav,22050,4.0,A,"begging call, call"
+1167062,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1167062.wav,22050,4.0,A,"begging call, call"
+1163562,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1163562.wav,22050,4.0,A,call
+1155812,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1155812.wav,22050,4.0,A,song
+1152620,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1152620.wav,22050,4.0,A,song
+1152300,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1152300.wav,22050,4.0,A,song
+1152246,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1152246.wav,22050,4.0,A,song
+1151595,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1151595.wav,22050,4.0,A,call
+1141953,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1141953.wav,22050,4.0,A,song
+1141773,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1141773.wav,22050,4.0,A,song
+1137711,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1137711.wav,22050,4.0,A,song
+1137640,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1137640.wav,22050,4.0,A,song
+1137520,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1137520.wav,22050,4.0,A,call
+1106174,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1106174.wav,22050,4.0,A,song
+1106173,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1106173.wav,22050,4.0,A,song
+1104350,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1104350.wav,22050,4.0,A,call
+1103687,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1103687.wav,22050,4.0,A,call
+1101755,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1101755.wav,22050,4.0,A,song
+1101435,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1101435.wav,22050,4.0,A,alarm call
+1101229,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1101229.wav,22050,4.0,A,song
+1100272,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1100272.wav,22050,4.0,A,song
+1100198,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1100198.wav,22050,4.0,A,call
+1096000,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1096000.wav,22050,4.0,A,song
+1095855,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1095855.wav,22050,4.0,A,song
+1094592,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1094592.wav,22050,4.0,A,song
+1094420,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1094420.wav,22050,4.0,A,song
+1093596,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1093596.wav,22050,4.0,A,song
+1093595,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1093595.wav,22050,4.0,A,song
+1092854,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1092854.wav,22050,4.0,A,"song, Gunshot."
+1092504,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1092504.wav,22050,4.0,A,song
+1092333,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1092333.wav,22050,4.0,A,song
+1092231,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1092231.wav,22050,4.0,A,song
+1091987,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1091987.wav,22050,4.0,A,song
+1091980,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1091980.wav,22050,4.0,A,song
+1091255,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1091255.wav,22050,4.0,A,song
+1088904,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1088904.wav,22050,4.0,A,alarm call
+1088818,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1088818.wav,22050,4.0,A,
+1088490,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1088490.wav,22050,4.0,A,song
+1087991,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1087991.wav,22050,4.0,A,song
+1087598,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1087598.wav,22050,4.0,A,call
+1087531,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1087531.wav,22050,4.0,A,call
+1087530,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1087530.wav,22050,4.0,A,call
+1087377,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1087377.wav,22050,4.0,A,song
+1085855,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1085855.wav,22050,4.0,A,song
+1085132,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1085132.wav,22050,4.0,A,song
+1085055,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1085055.wav,22050,4.0,A,song
+1084417,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1084417.wav,22050,4.0,A,song
+1084325,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1084325.wav,22050,4.0,A,song
+1083021,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1083021.wav,22050,4.0,A,call
+1082760,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1082760.wav,22050,4.0,A,song
+1082759,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1082759.wav,22050,4.0,A,song
+1082614,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1082614.wav,22050,4.0,A,call
+1082612,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1082612.wav,22050,4.0,A,song
+1082599,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1082599.wav,22050,4.0,A,call
+1079340,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1079340.wav,22050,4.0,A,song
+1079218,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1079218.wav,22050,4.0,A,song
+1079215,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1079215.wav,22050,4.0,A,song
+1072503,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1072503.wav,22050,4.0,A,call
+1072009,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1072009.wav,22050,4.0,A,call
+1056257,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1056257.wav,22050,4.0,A,"call, song"
+1052337,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1052337.wav,22050,4.0,A,"song, Traffic Noise"
+1052236,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1052236.wav,22050,4.0,A,call
+1049551,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1049551.wav,22050,4.0,A,"call, social calls"
+1048483,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1048483.wav,22050,4.0,A,call
+1047739,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1047739.wav,22050,4.0,A,song
+1046158,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1046158.wav,22050,4.0,A,song
+1041642,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1041642.wav,22050,4.0,A,"call, song"
+1039287,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1039287.wav,22050,4.0,A,"alarm call, call"
+1031070,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1031070.wav,22050,4.0,A,
+1031069,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1031069.wav,22050,4.0,A,
+1029870,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1029870.wav,22050,4.0,A,song
+1009333,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC1009333.wav,22050,4.0,A,song
+999962,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC999962.wav,22050,4.0,A,song
+997668,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC997668.wav,22050,4.0,A,song
+996274,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC996274.wav,22050,4.0,A,song
+995375,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC995375.wav,22050,4.0,A,song
+995195,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC995195.wav,22050,4.0,A,song
+994570,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC994570.wav,22050,4.0,A,song
+994505,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC994505.wav,22050,4.0,A,song
+994504,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC994504.wav,22050,4.0,A,song
+993693,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC993693.wav,22050,4.0,A,song
+992471,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC992471.wav,22050,4.0,A,song
+990694,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC990694.wav,22050,4.0,A,call
+990598,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC990598.wav,22050,4.0,A,song
+990596,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC990596.wav,22050,4.0,A,song
+990594,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC990594.wav,22050,4.0,A,call
+989898,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC989898.wav,22050,4.0,A,call
+988017,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC988017.wav,22050,4.0,A,song
+987878,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC987878.wav,22050,4.0,A,song
+987877,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC987877.wav,22050,4.0,A,song
+987769,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC987769.wav,22050,4.0,A,song
+987454,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC987454.wav,22050,4.0,A,song
+987453,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC987453.wav,22050,4.0,A,call
+986668,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC986668.wav,22050,4.0,A,song
+986235,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC986235.wav,22050,4.0,A,call
+986043,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC986043.wav,22050,4.0,A,song
+985820,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC985820.wav,22050,4.0,A,"alarm call, call"
+985810,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC985810.wav,22050,4.0,A,"call, song, wing fluttering"
+985185,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC985185.wav,22050,4.0,A,"aberrant, song"
+985092,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC985092.wav,22050,4.0,A,song
+984172,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC984172.wav,22050,4.0,A,song
+983564,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC983564.wav,22050,4.0,A,call
+983069,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC983069.wav,22050,4.0,A,alarm call
+981346,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC981346.wav,22050,4.0,A,song
+978868,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC978868.wav,22050,4.0,A,song
+978771,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC978771.wav,22050,4.0,A,song
+978611,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC978611.wav,22050,4.0,A,song
+976634,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC976634.wav,22050,4.0,A,song
+976529,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC976529.wav,22050,4.0,A,song
+975502,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC975502.wav,22050,4.0,A,song
+975494,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC975494.wav,22050,4.0,A,call
+975092,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC975092.wav,22050,4.0,A,song
+975084,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC975084.wav,22050,4.0,A,song
+974023,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC974023.wav,22050,4.0,A,"call, song"
+972649,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC972649.wav,22050,4.0,A,song
+964319,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC964319.wav,22050,4.0,A,song
+964295,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC964295.wav,22050,4.0,A,song
+962707,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC962707.wav,22050,4.0,A,"song, Industrial noise, voices"
+962275,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC962275.wav,22050,4.0,A,call
+962211,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC962211.wav,22050,4.0,A,song
+962161,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC962161.wav,22050,4.0,A,subsong
+956913,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC956913.wav,22050,4.0,A,alarm call
+956889,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC956889.wav,22050,4.0,A,alarm call
+956887,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC956887.wav,22050,4.0,A,call
+956880,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC956880.wav,22050,4.0,A,"alarm call, call"
+956876,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC956876.wav,22050,4.0,A,call
+955699,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC955699.wav,22050,4.0,A,song
+941815,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC941815.wav,22050,4.0,A,call
+941807,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC941807.wav,22050,4.0,A,song
+939098,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC939098.wav,22050,4.0,A,song
+929206,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC929206.wav,22050,4.0,A,call
+926978,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC926978.wav,22050,4.0,A,song
+926836,2,Parus major,vogel_dataset_v1/clips_wav/Parus_major/XC926836.wav,22050,4.0,A,song
+1198517,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1198517.wav,22050,4.0,A,call
+1198159,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1198159.wav,22050,4.0,A,call
+1194085,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1194085.wav,22050,4.0,A,call
+1193263,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1193263.wav,22050,4.0,A,"call, ""zit"" and ""tew"" calls"
+1193077,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1193077.wav,22050,4.0,A,call
+1190050,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1190050.wav,22050,4.0,A,call
+1188869,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1188869.wav,22050,4.0,A,song
+1188867,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1188867.wav,22050,4.0,A,song
+1186298,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1186298.wav,22050,4.0,A,call
+1181773,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1181773.wav,22050,4.0,A,call
+1179616,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1179616.wav,22050,4.0,A,song
+1167219,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167219.wav,22050,4.0,A,call
+1167182,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167182.wav,22050,4.0,A,song
+1167181,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167181.wav,22050,4.0,A,song
+1167065,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1167065.wav,22050,4.0,A,song
+1163567,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1163567.wav,22050,4.0,A,"call, ""rain call"""
+1156200,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1156200.wav,22050,4.0,A,call
+1156198,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1156198.wav,22050,4.0,A,call
+1156197,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1156197.wav,22050,4.0,A,call
+1152733,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152733.wav,22050,4.0,A,"call, song"
+1152618,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152618.wav,22050,4.0,A,song
+1152309,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152309.wav,22050,4.0,A,call
+1152306,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152306.wav,22050,4.0,A,song
+1152297,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152297.wav,22050,4.0,A,call
+1152296,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152296.wav,22050,4.0,A,song
+1152295,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152295.wav,22050,4.0,A,call
+1152195,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1152195.wav,22050,4.0,A,song
+1151736,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1151736.wav,22050,4.0,A,call
+1151574,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1151574.wav,22050,4.0,A,song
+1151558,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1151558.wav,22050,4.0,A,song
+1151406,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1151406.wav,22050,4.0,A,song
+1150193,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1150193.wav,22050,4.0,A,song
+1149298,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1149298.wav,22050,4.0,A,song
+1148715,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1148715.wav,22050,4.0,A,song
+1146147,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1146147.wav,22050,4.0,A,song
+1146145,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1146145.wav,22050,4.0,A,call
+1145357,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1145357.wav,22050,4.0,A,"imitation, song"
+1145353,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1145353.wav,22050,4.0,A,song
+1145351,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1145351.wav,22050,4.0,A,"imitation, song"
+1145346,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1145346.wav,22050,4.0,A,call
+1145042,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1145042.wav,22050,4.0,A,song
+1144825,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1144825.wav,22050,4.0,A,song
+1144779,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1144779.wav,22050,4.0,A,song
+1140339,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1140339.wav,22050,4.0,A,song
+1140338,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1140338.wav,22050,4.0,A,song
+1138891,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1138891.wav,22050,4.0,A,song
+1138259,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1138259.wav,22050,4.0,A,"call, song"
+1135886,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1135886.wav,22050,4.0,A,song
+1135135,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1135135.wav,22050,4.0,A,call
+1134862,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1134862.wav,22050,4.0,A,"call, flat call from the Balkans"
+1134861,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1134861.wav,22050,4.0,A,"call, flat call"
+1134469,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1134469.wav,22050,4.0,A,"alarm call, call, typical descending call from the balkans"
+1134468,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1134468.wav,22050,4.0,A,"alarm call, call, typical descending call from the balkans"
+1134407,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1134407.wav,22050,4.0,A,"call, song"
+1133887,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1133887.wav,22050,4.0,A,call
+1133795,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1133795.wav,22050,4.0,A,call
+1107251,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1107251.wav,22050,4.0,A,song
+1106637,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1106637.wav,22050,4.0,A,song
+1105935,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1105935.wav,22050,4.0,A,song
+1105911,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1105911.wav,22050,4.0,A,song
+1105658,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1105658.wav,22050,4.0,A,song
+1105197,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1105197.wav,22050,4.0,A,call
+1105089,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1105089.wav,22050,4.0,A,song
+1102215,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1102215.wav,22050,4.0,A,song
+1102214,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1102214.wav,22050,4.0,A,song
+1101684,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1101684.wav,22050,4.0,A,call
+1101447,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1101447.wav,22050,4.0,A,song
+1101171,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1101171.wav,22050,4.0,A,song
+1098403,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1098403.wav,22050,4.0,A,"call, raincall"
+1098402,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1098402.wav,22050,4.0,A,"call, song"
+1098401,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1098401.wav,22050,4.0,A,"call, song"
+1098400,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1098400.wav,22050,4.0,A,song
+1097980,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1097980.wav,22050,4.0,A,"call, song"
+1097979,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1097979.wav,22050,4.0,A,song
+1097978,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1097978.wav,22050,4.0,A,song
+1097932,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1097932.wav,22050,4.0,A,"song, breeding calls"
+1097865,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1097865.wav,22050,4.0,A,call
+1097367,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1097367.wav,22050,4.0,A,song
+1095776,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1095776.wav,22050,4.0,A,"call, song"
+1095018,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1095018.wav,22050,4.0,A,song
+1093900,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1093900.wav,22050,4.0,A,song
+1093897,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1093897.wav,22050,4.0,A,song
+1093141,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1093141.wav,22050,4.0,A,song
+1092889,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1092889.wav,22050,4.0,A,call
+1092449,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1092449.wav,22050,4.0,A,song
+1092011,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1092011.wav,22050,4.0,A,call
+1091958,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1091958.wav,22050,4.0,A,song
+1091253,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1091253.wav,22050,4.0,A,song
+1091209,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1091209.wav,22050,4.0,A,song
+1091182,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1091182.wav,22050,4.0,A,song
+1091120,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1091120.wav,22050,4.0,A,call
+1090869,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1090869.wav,22050,4.0,A,"call, ""zit"" call"
+1090818,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1090818.wav,22050,4.0,A,"call, ""zit"" call"
+1090760,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1090760.wav,22050,4.0,A,song
+1090756,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1090756.wav,22050,4.0,A,call
+1090516,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1090516.wav,22050,4.0,A,call
+1089321,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1089321.wav,22050,4.0,A,song
+1089320,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1089320.wav,22050,4.0,A,song
+1088506,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1088506.wav,22050,4.0,A,song
+1087372,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1087372.wav,22050,4.0,A,song
+1086462,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1086462.wav,22050,4.0,A,song
+1086448,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1086448.wav,22050,4.0,A,"call, song, ""diu"" call"
+1086441,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1086441.wav,22050,4.0,A,"call, song, ""zit"" call"
+1086430,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1086430.wav,22050,4.0,A,"call, song"
+1086254,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1086254.wav,22050,4.0,A,"song, displaying"
+1086253,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1086253.wav,22050,4.0,A,"song, displaying"
+1086079,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1086079.wav,22050,4.0,A,song
+1085755,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1085755.wav,22050,4.0,A,"call, subsong"
+1085461,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1085461.wav,22050,4.0,A,song
+1079234,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1079234.wav,22050,4.0,A,song
+1079233,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1079233.wav,22050,4.0,A,song
+1079232,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1079232.wav,22050,4.0,A,song
+1079231,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1079231.wav,22050,4.0,A,song
+1079230,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1079230.wav,22050,4.0,A,song
+1079192,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1079192.wav,22050,4.0,A,song
+1075013,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1075013.wav,22050,4.0,A,"call, song, ""rain call"""
+1073090,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1073090.wav,22050,4.0,A,call
+1065478,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1065478.wav,22050,4.0,A,"call, flight call"
+1063757,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1063757.wav,22050,4.0,A,"song, traffic noise, wind"
+1063755,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1063755.wav,22050,4.0,A,"song, Traffic Noise"
+1062222,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1062222.wav,22050,4.0,A,"call, flight call"
+1031054,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1031054.wav,22050,4.0,A,call
+1031051,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1031051.wav,22050,4.0,A,song
+1027808,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1027808.wav,22050,4.0,A,song
+1026031,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1026031.wav,22050,4.0,A,song
+1026028,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1026028.wav,22050,4.0,A,song
+1026024,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1026024.wav,22050,4.0,A,song
+1023759,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1023759.wav,22050,4.0,A,call
+1015826,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1015826.wav,22050,4.0,A,song
+1014595,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1014595.wav,22050,4.0,A,uncertain
+1013520,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1013520.wav,22050,4.0,A,song
+1013519,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1013519.wav,22050,4.0,A,song
+1011359,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1011359.wav,22050,4.0,A,song
+1011357,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1011357.wav,22050,4.0,A,song
+1011355,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1011355.wav,22050,4.0,A,song
+1011036,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1011036.wav,22050,4.0,A,song
+1010196,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1010196.wav,22050,4.0,A,song
+1009818,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1009818.wav,22050,4.0,A,song
+1009817,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1009817.wav,22050,4.0,A,song
+1008576,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1008576.wav,22050,4.0,A,call
+1007226,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1007226.wav,22050,4.0,A,song
+1006402,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1006402.wav,22050,4.0,A,song
+1006400,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1006400.wav,22050,4.0,A,call
+1006399,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1006399.wav,22050,4.0,A,call
+1006398,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1006398.wav,22050,4.0,A,song
+1005992,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1005992.wav,22050,4.0,A,song
+1005325,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1005325.wav,22050,4.0,A,song
+1002694,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1002694.wav,22050,4.0,A,song
+1002489,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1002489.wav,22050,4.0,A,Kick song
+1002023,3,Fringilla coelebs,vogel_dataset_v1/clips_wav/Fringilla_coelebs/XC1002023.wav,22050,4.0,A,call
+1175751,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1175751.wav,22050,4.0,A,call
+1167340,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1167340.wav,22050,4.0,A,song
+1157657,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1157657.wav,22050,4.0,A,song
+1156447,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1156447.wav,22050,4.0,A,call
+1156445,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1156445.wav,22050,4.0,A,call
+1152785,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1152785.wav,22050,4.0,A,song
+1152146,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1152146.wav,22050,4.0,A,"call, song"
+1152144,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1152144.wav,22050,4.0,A,"call, song"
+1151383,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1151383.wav,22050,4.0,A,song
+1151381,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1151381.wav,22050,4.0,A,song
+1151083,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1151083.wav,22050,4.0,A,"call, song, Excited male calls"
+1145371,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1145371.wav,22050,4.0,A,"call, song"
+1145322,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1145322.wav,22050,4.0,A,"call, song"
+1145202,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1145202.wav,22050,4.0,A,"call, song"
+1138674,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1138674.wav,22050,4.0,A,song
+1136480,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1136480.wav,22050,4.0,A,"call, different calls"
+1136052,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1136052.wav,22050,4.0,A,call
+1104607,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1104607.wav,22050,4.0,A,song
+1103781,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1103781.wav,22050,4.0,A,song
+1096343,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1096343.wav,22050,4.0,A,"call, song"
+1092252,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1092252.wav,22050,4.0,A,call
+1092251,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1092251.wav,22050,4.0,A,song
+1092250,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1092250.wav,22050,4.0,A,call
+1089317,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1089317.wav,22050,4.0,A,song
+1088280,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1088280.wav,22050,4.0,A,song
+1088279,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1088279.wav,22050,4.0,A,song
+1086064,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1086064.wav,22050,4.0,A,call
+1085990,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1085990.wav,22050,4.0,A,"call, song, Courtship display at the nest"
+1085988,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1085988.wav,22050,4.0,A,"call, song, Courtship display at the nest"
+1085987,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1085987.wav,22050,4.0,A,"call, song, Courtship display at the nest"
+1082761,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1082761.wav,22050,4.0,A,song
+1082701,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1082701.wav,22050,4.0,A,displaying
+1082700,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1082700.wav,22050,4.0,A,call
+1079434,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1079434.wav,22050,4.0,A,"call, traffic noise, wind, dogs"
+1079433,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1079433.wav,22050,4.0,A,"begging call, call, traffic noise, wind, "
+1077522,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1077522.wav,22050,4.0,A,"call, traffic noise, "
+1077520,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1077520.wav,22050,4.0,A,call
+1076087,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1076087.wav,22050,4.0,A,"call, song"
+1075321,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1075321.wav,22050,4.0,A,"call, aircraft noise, human voices"
+1075318,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1075318.wav,22050,4.0,A,"call, human voices, "
+1075317,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1075317.wav,22050,4.0,A,begging call
+1075316,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1075316.wav,22050,4.0,A,begging call
+1075299,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1075299.wav,22050,4.0,A,call
+1068485,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1068485.wav,22050,4.0,A,call
+1068482,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1068482.wav,22050,4.0,A,call
+1063743,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1063743.wav,22050,4.0,A,"call, song"
+1062518,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1062518.wav,22050,4.0,A,call
+1054295,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1054295.wav,22050,4.0,A,"call, song, traffic noise, wind"
+1054290,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1054290.wav,22050,4.0,A,"call, traffic noise, wind"
+1053149,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1053149.wav,22050,4.0,A,call
+1047611,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1047611.wav,22050,4.0,A,call
+1047609,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1047609.wav,22050,4.0,A,call
+1047608,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1047608.wav,22050,4.0,A,call
+1047607,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1047607.wav,22050,4.0,A,call
+1047603,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1047603.wav,22050,4.0,A,call
+1006302,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1006302.wav,22050,4.0,A,"call, Traffic."
+1006295,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1006295.wav,22050,4.0,A,song
+1006294,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1006294.wav,22050,4.0,A,song
+1005437,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC1005437.wav,22050,4.0,A,song
+997058,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC997058.wav,22050,4.0,A,"call, Social calls"
+997055,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC997055.wav,22050,4.0,A,call
+997054,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC997054.wav,22050,4.0,A,"call, song"
+997014,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC997014.wav,22050,4.0,A,call
+996907,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC996907.wav,22050,4.0,A,"begging call, call"
+996905,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC996905.wav,22050,4.0,A,"begging call, call"
+996904,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC996904.wav,22050,4.0,A,"begging call, call"
+996902,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC996902.wav,22050,4.0,A,"begging call, call"
+996901,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC996901.wav,22050,4.0,A,"begging call, call"
+996900,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC996900.wav,22050,4.0,A,"begging call, call"
+996897,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC996897.wav,22050,4.0,A,"begging call, call"
+996896,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC996896.wav,22050,4.0,A,"begging call, call"
+995205,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC995205.wav,22050,4.0,A,call
+990022,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC990022.wav,22050,4.0,A,call
+986327,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC986327.wav,22050,4.0,A,
+980255,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC980255.wav,22050,4.0,A,"call, social call"
+977863,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC977863.wav,22050,4.0,A,call
+975549,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC975549.wav,22050,4.0,A,song
+973866,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC973866.wav,22050,4.0,A,call
+953713,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC953713.wav,22050,4.0,A,call
+953167,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC953167.wav,22050,4.0,A,"call, song"
+949513,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC949513.wav,22050,4.0,A,call
+949511,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC949511.wav,22050,4.0,A,flight call
+949510,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC949510.wav,22050,4.0,A,call
+939690,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC939690.wav,22050,4.0,A,call
+939689,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC939689.wav,22050,4.0,A,call
+939688,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC939688.wav,22050,4.0,A,call
+939685,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC939685.wav,22050,4.0,A,call
+939683,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC939683.wav,22050,4.0,A,call
+936800,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC936800.wav,22050,4.0,A,"dawn song, group song"
+932440,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC932440.wav,22050,4.0,A,call
+926987,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC926987.wav,22050,4.0,A,"call, wing beat"
+926985,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC926985.wav,22050,4.0,A,"call, wing beat"
+926983,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC926983.wav,22050,4.0,A,"call, wing beat"
+926793,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC926793.wav,22050,4.0,A,"call, dormitory"
+925821,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC925821.wav,22050,4.0,A,call
+924119,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC924119.wav,22050,4.0,A,call
+924117,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC924117.wav,22050,4.0,A,call
+923724,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC923724.wav,22050,4.0,A,"call, display"
+922576,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC922576.wav,22050,4.0,A,"call, dormitory"
+922542,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC922542.wav,22050,4.0,A,"call, song"
+922539,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC922539.wav,22050,4.0,A,"call, song"
+922312,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC922312.wav,22050,4.0,A,"call, dormitory"
+918889,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC918889.wav,22050,4.0,A,"begging call, call"
+918888,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC918888.wav,22050,4.0,A,"begging call, call"
+918887,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC918887.wav,22050,4.0,A,"begging call, call"
+913339,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC913339.wav,22050,4.0,A,call
+913338,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC913338.wav,22050,4.0,A,call
+913337,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC913337.wav,22050,4.0,A,call
+908403,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC908403.wav,22050,4.0,A,call
+908354,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC908354.wav,22050,4.0,A,song
+907848,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC907848.wav,22050,4.0,A,song
+906531,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC906531.wav,22050,4.0,A,song
+906529,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC906529.wav,22050,4.0,A,call
+906170,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC906170.wav,22050,4.0,A,call
+901060,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901060.wav,22050,4.0,A,"call, song"
+901059,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901059.wav,22050,4.0,A,"call, song"
+901058,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901058.wav,22050,4.0,A,"call, song"
+901057,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901057.wav,22050,4.0,A,song
+901056,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901056.wav,22050,4.0,A,song
+901055,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901055.wav,22050,4.0,A,"call, song"
+901054,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901054.wav,22050,4.0,A,call
+901053,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901053.wav,22050,4.0,A,call
+901052,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901052.wav,22050,4.0,A,call
+901051,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901051.wav,22050,4.0,A,song
+901050,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901050.wav,22050,4.0,A,"alarm call, anxiety calls"
+901049,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC901049.wav,22050,4.0,A,call
+898810,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC898810.wav,22050,4.0,A,"call, song"
+897743,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC897743.wav,22050,4.0,A,call
+896493,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC896493.wav,22050,4.0,A,"call, song"
+896492,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC896492.wav,22050,4.0,A,"call, song"
+893164,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC893164.wav,22050,4.0,A,"call, traffic noises, wingbeats"
+882124,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC882124.wav,22050,4.0,A,call
+881741,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC881741.wav,22050,4.0,A,song
+881740,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC881740.wav,22050,4.0,A,call
+879927,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC879927.wav,22050,4.0,A,call
+872123,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC872123.wav,22050,4.0,A,song
+844516,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC844516.wav,22050,4.0,A,"call, traffic noises, wingbeats"
+844513,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC844513.wav,22050,4.0,A,"call, traffic noises"
+843477,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC843477.wav,22050,4.0,A,alarm call
+842414,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC842414.wav,22050,4.0,A,song
+841356,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC841356.wav,22050,4.0,A,song
+837455,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC837455.wav,22050,4.0,A,"call, flock; dormitory"
+835068,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC835068.wav,22050,4.0,A,call
+835066,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC835066.wav,22050,4.0,A,call
+835064,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC835064.wav,22050,4.0,A,call
+835058,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC835058.wav,22050,4.0,A,call
+831916,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC831916.wav,22050,4.0,A,song
+820872,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC820872.wav,22050,4.0,A,alarm call
+820341,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC820341.wav,22050,4.0,A,"call, wing beats, aircraft noise"
+820340,4,Passer domesticus,vogel_dataset_v1/clips_wav/Passer_domesticus/XC820340.wav,22050,4.0,A,"call, wing beats, insect noises"

@@ -2,8 +2,16 @@
   "seed": 42,
   "epochs": 30,
   "batch_size": 16,
+  "opnamen_per_soort": {
+    "Huismus": 150,
+    "Koolmees": 150,
+    "Merel": 150,
+    "Roodborst": 150,
+    "Vink": 150
+  },
+  "verwacht_opnamen_per_soort": null,
   "learning_rate": 0.001,
-  "apparaat": "cpu",
+  "apparaat": "cuda",
   "model": "VogelCNN: Conv8, Conv16, AdaptiveAvgPool4x4, Linear5",
   "optimizer": "Adam",
   "loss": "CrossEntropyLoss",
@@ -12,11 +20,11 @@
   "verdeling": "StratifiedGroupKFold; groep 0=test, 1=validatie, 2-4=train",
   "groepssleutel": "SHA256 van float32-spectrogram",
   "aantallen": {
-    "train": 75,
-    "test": 25,
-    "validatie": 25
+    "train": 450,
+    "validatie": 150,
+    "test": 150
   },
-  "unieke_spectrogrammen": 124,
+  "unieke_spectrogrammen": 748,
   "invoervorm": [
     1,
     128,
@@ -27,7 +35,11 @@
   "n_fft": 2048,
   "hop_length": 512,
   "n_mels": 128,
-  "normalisatie": "log-Mel per fragment naar [0, 1], reeds uitgevoerd door convert.py",
+  "center": true,
+  "pad_mode": "constant",
+  "power": 2.0,
+  "normalisatie": "log-Mel per fragment naar [0, 1], berekend uit WAV per sample",
+  "spectrogramopslag": "geen; conversie tijdens uitvoering in VogelDataset",
   "labelnamen": [
     "Merel",
     "Roodborst",
@@ -42,13 +54,15 @@
     "Fringilla coelebs",
     "Passer domesticus"
   ],
-  "csv_sha256": "09d5b91441423b7f1403916cfcaa4f71b90058576147edab20b1b63d645c6876",
+  "csv_sha256": "aa31d3e18f43bbb5a6a91aa6ac54873db4c6740720122750d2bb0c82e8c48d3b",
   "versies": {
     "python": "3.12.3",
     "numpy": "2.5.2",
     "pandas": "3.0.5",
     "torch": "2.14.0+cu130",
     "scikit-learn": "1.9.0",
-    "matplotlib": "3.11.1"
+    "matplotlib": "3.11.1",
+    "librosa": "1.0.1",
+    "soundfile": "0.14.0"
   }
 }
